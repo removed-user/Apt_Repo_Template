@@ -1,4 +1,4 @@
-theme: jekyll-theme-cayman # Or primer, minimal, slate, etc.
+theme: hacker # Or primer, minimal, slate, etc.
 include:
   - dists
   - pool
