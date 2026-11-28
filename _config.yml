@@ -1,0 +1,8 @@
+theme: jekyll-theme-cayman # Or primer, minimal, slate, etc.
+include:
+  - dists
+  - pool
+  - "*.gpg"
+  - "Release*"
+  - "InRelease"
+  - "Packages*"
